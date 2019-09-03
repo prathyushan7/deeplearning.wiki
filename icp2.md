@@ -3,8 +3,7 @@
 ### code1
 ![https://github.com/prathyushan7/deeplearning/blob/master/icp2/documentation/code1.PNG](https://github.com/prathyushan7/deeplearning/blob/master/icp2/documentation/code1.PNG)
 ### output1
-
-https://github.com/prathyushan7/deeplearning/blob/master/icp2/documentation/output1.PNG
+![](https://github.com/prathyushan7/deeplearning/blob/master/icp2/documentation/output1.PNG)
 # Task2
 ## Write a program that returns every other char of a given string starting with first using a function named string_alternative.
 ### code2
